@@ -19,7 +19,6 @@ func PrintComb() {
 					z01.PrintRune(rune(h))
 					z01.PrintRune(',')
 					z01.PrintRune(' ')
-
 				}
 			}
 		}
