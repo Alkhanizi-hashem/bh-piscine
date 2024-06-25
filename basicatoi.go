@@ -7,5 +7,11 @@ func BasicAtoi(s string) int {
 		num += int(y - 48)
 		num = num * 10
 	}
+	if num >= 0 {
+		return num
+	}
+	if num < 0 {
+		return num * -1
+	}
 	return num
 }
