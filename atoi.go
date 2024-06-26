@@ -20,11 +20,15 @@ func Atoi(s string) int {
 			num += int(y - 48)
 		}
 	}
+
+	if x > 1 || r > 1 {
+		return 0
+	}
+	if x >= 1 && r >= 1 {
+		return 0
+	}
 	if x == 1 {
 		return num * -1
-	}
-	if x > 1 || r > 1 || (x == 1 && r == 1) {
-		return 0
 	}
 	return num
 }
