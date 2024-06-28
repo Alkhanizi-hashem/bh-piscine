@@ -1,6 +1,7 @@
 package piscine
 
 func Atoi(s string) int {
+	//"12345"
 	arr := []rune(s)
 	num := 0
 	x := 0
@@ -21,6 +22,7 @@ func Atoi(s string) int {
 		if y >= 48 && y <= 57 {
 			num = num * 10
 			num += int(y - 48)
+			
 		}
 	}
 
@@ -34,4 +36,5 @@ func Atoi(s string) int {
 		return num * -1
 	}
 	return num
+	
 }
