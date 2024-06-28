@@ -14,6 +14,7 @@ func PrintComb2() {
 							z01.PrintRune(' ')
 							z01.PrintRune(k)
 							z01.PrintRune(h)
+							z01.PrintRune('\n')
 							return
 						} else {
 							z01.PrintRune(i)
@@ -30,5 +31,5 @@ func PrintComb2() {
 			}
 		}
 	}
-	z01.PrintRune('\n')
+	
 }
