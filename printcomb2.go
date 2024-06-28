@@ -31,5 +31,4 @@ func PrintComb2() {
 			}
 		}
 	}
-	
 }
