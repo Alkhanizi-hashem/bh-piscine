@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	fmt.Println(piscine.Sqrt(100))
-	fmt.Println(piscine.Sqrt(-3))
+	fmt.Println(piscine.IsPrime(27))
+	fmt.Println(piscine.IsPrime(4))
 }
