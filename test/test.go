@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	arg1 := 17
-	fmt.Println(piscine.Fibonacci(arg1))
+	fmt.Println(piscine.Sqrt(100))
+	fmt.Println(piscine.Sqrt(-3))
 }
