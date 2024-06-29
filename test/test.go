@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	arg := 0
-	fmt.Println(piscine.IterativeFactorial(arg))
+	arg := -1
+	fmt.Println(piscine.RecursiveFactorial(arg))
 }
