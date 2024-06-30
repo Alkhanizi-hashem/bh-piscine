@@ -8,7 +8,10 @@ func Index(s string, toFind string) int {
 	arr1 := []rune(toFind)
 	x := -1
 	c := 1
-	for i := 0; i < len(s); i++ {
+	if arr[len(s)-1] == arr1[0] && len(toFind) == 1 {
+		return len(s) - 1
+	}
+	for i := 0; i < len(s)-1; i++ {
 		if arr[i] == arr1[0] {
 			if len(toFind) == 1 {
 				return i
