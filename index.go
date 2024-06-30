@@ -29,7 +29,7 @@ func Index(s string, toFind string) int {
 					return x
 				}
 				r++
-				if r == len(s) {
+				if r == len(s)-1 {
 					return 0
 				}
 			}
