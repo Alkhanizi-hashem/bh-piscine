@@ -4,6 +4,7 @@ func Index(s string, toFind string) int {
 	arr := []rune(s)
 	arr1 := []rune(toFind)
 	x := -1
+	c := 1
 	for i := 0; i < len(s); i++ {
 		if arr[i] == arr1[0] {
 			if len(toFind) == 1 {
@@ -14,6 +15,11 @@ func Index(s string, toFind string) int {
 					x = -1
 				} else if j == 0 && arr[i] == arr1[j] {
 					x = i
+				} else if arr[i+j] == arr1[j] {
+					c++
+				}
+				if c == len(toFind) {
+					return x
 				}
 			}
 		}
