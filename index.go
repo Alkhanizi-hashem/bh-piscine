@@ -8,7 +8,6 @@ func Index(s string, toFind string) int {
 	arr1 := []rune(toFind)
 	x := -1
 	c := 1
-	r := 0
 	if arr[len(s)-1] == arr1[0] && len(toFind) == 1 {
 		return (len(s) - 1)
 	}
@@ -18,18 +17,17 @@ func Index(s string, toFind string) int {
 				return i
 			}
 			for j := 0; j < len(toFind); j++ {
-				if arr[i+r] != arr1[j] {
+				if arr[i+j] != arr1[j] {
 					x = -1
 				} else if j == 0 && arr[i] == arr1[j] {
 					x = i
-				} else if arr[i+r] == arr1[j] {
+				} else if arr[i+j] == arr1[j] {
 					c++
 				}
 				if c == len(toFind) {
 					return x
 				}
-				r++
-				if r == len(s)-1 {
+				if i+j == len(s) {
 					return 0
 				}
 			}
