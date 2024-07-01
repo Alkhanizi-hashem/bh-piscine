@@ -10,7 +10,7 @@ func main() {
 	args := os.Args
 	x := string(args[0])
 	var arr []rune
-	for i := len(x) - 1; i >= 1; i-- {
+	for i := len(x) - 1; i >= 0; i-- {
 		if x[i] == '/' {
 			break
 		}
@@ -19,4 +19,5 @@ func main() {
 	for i := len(arr) - 1; i >= 0; i-- {
 		z01.PrintRune(arr[i])
 	}
+	z01.PrintRune('\n')
 }
