@@ -21,7 +21,7 @@ func main() {
 	for i := 1; i < len(args); i++ {
 		for j := 0; j < len(args[i]); j++ {
 			z01.PrintRune(rune(args[i][j]))
-			z01.PrintRune('\n')
 		}
+		z01.PrintRune('\n')
 	}
 }
