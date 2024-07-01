@@ -18,9 +18,10 @@ func main() {
 			}
 		}
 	}
-	for h := 1; h < len(args); h++ {
-		c := args[h]
-		z01.PrintRune(rune(c[0]))
-		z01.PrintRune('\n')
+	for i := 1; i < len(args); i++ {
+		for j := 0; j < len(args[i]); j++ {
+			z01.PrintRune(rune(args[i][j]))
+			z01.PrintRune('\n')
+		}
 	}
 }
