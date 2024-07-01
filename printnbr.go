@@ -3,16 +3,17 @@ package piscine
 import "github.com/01-edu/z01"
 
 func PrintNbr(n int) {
+	var arr []rune
 	if n == 0 {
-		z01.PrintRune('0')
+		arr = append(arr, '0')
 		return
 	}
 	if n < 0 {
-		z01.PrintRune('-')
+		arr = append(arr, '-')
 		n = n * -1
 	}
 	if n == -9223372036854775808 {
-		z01.PrintRune('9')
+		arr = append(arr, '9')
 		n = 223372036854775808
 	}
 	x := n
@@ -30,6 +31,9 @@ func PrintNbr(n int) {
 		x = n / q
 		n = n % q
 		q = q / 10
-		z01.PrintRune(rune(x + 48))
+		arr = append(arr, rune(x+48))
+	}
+	for _, r := range arr {
+		z01.PrintRune(r)
 	}
 }

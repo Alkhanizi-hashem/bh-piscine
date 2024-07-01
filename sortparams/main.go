@@ -11,7 +11,7 @@ func main() {
 	x := ""
 	for i := 1; i < len(args); i++ {
 		for j := i + 1; j < len(args); j++ {
-			if args[j][0] < args[i][0] {
+			if args[j][0] < args[i][0] || args[j][0] == args[i][0] && args[j][1] < args[i][1] {
 				x = args[i]
 				args[i] = args[j]
 				args[j] = x
