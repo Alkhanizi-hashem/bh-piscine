@@ -17,14 +17,11 @@ func main() {
 				x = 'A'
 				continue
 			}
-			for j := 0; j < len(args[i]); j++ {
-				n = Ato(args[i])
-				if n <= 0 || n > 27 {
-					z01.PrintRune(' ')
-					continue
-				} else if j == len(args[i])-1 {
-					z01.PrintRune(x + rune(n) - 1)
-				}
+			n = Ato(args[i])
+			if n <= 0 || n > 27 {
+				z01.PrintRune(' ')
+			} else {
+				z01.PrintRune(x + rune(n) - 1)
 			}
 		}
 	}
