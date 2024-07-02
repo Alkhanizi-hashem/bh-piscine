@@ -21,7 +21,7 @@ func main() {
 				continue
 			}
 			n = Ato(args[i])
-			if n <= 0 || n > 27 {
+			if n <= 0 || n >= 27 {
 				z01.PrintRune(' ')
 			} else {
 				z01.PrintRune(x + rune(n) - 1)
