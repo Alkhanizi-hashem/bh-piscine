@@ -10,6 +10,9 @@ func main() {
 	args := os.Args
 	x := 'a'
 	n := 0
+	if len(args) == 1 {
+		return
+	}
 	if len(args) > 1 {
 		for i := 1; i < len(args); i++ {
 			n = 0
