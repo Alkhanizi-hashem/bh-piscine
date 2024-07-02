@@ -18,23 +18,50 @@ func main() {
 				continue
 			}
 			for j := 0; j < len(args[i]); j++ {
-				if rune(args[i][j]) >= 49 && rune(args[i][j]) <= 57 {
-					n *= 10
-					n += int(args[i][j] - 48)
-				}
-				if n <= 0 || n > 27 || rune(args[i][j]) < 49 || rune(args[i][j]) > 57 {
+				n = Ato(args[i])
+				if n <= 0 || n > 27 {
 					z01.PrintRune(' ')
 					continue
-				}
-				if args[i] == "20" {
-					z01.PrintRune(19 + x)
-				}
-				if j == len(args[i])-1 {
+				} else if j == len(args[i])-1 {
 					z01.PrintRune(x + rune(n) - 1)
 				}
 			}
 		}
-
-		z01.PrintRune('\n')
 	}
+	z01.PrintRune('\n')
+}
+
+func Ato(s string) int {
+	arr := []rune(s)
+	num := 0
+	x := 0
+	r := 0
+	for i, y := range arr {
+		if (y < 48 || y > 57) && (y != 45 && y != 43) {
+			return 0
+		}
+		if i != 0 && (y == 43 || y == 45) {
+			return 0
+		}
+		if y == 45 {
+			x++
+		}
+		if y == 43 {
+			r++
+		}
+		if y >= 48 && y <= 57 {
+			num = num * 10
+			num += int(y - 48)
+		}
+	}
+	if x > 1 || r > 1 {
+		return 0
+	}
+	if x >= 1 && r >= 1 {
+		return 0
+	}
+	if x == 1 {
+		return num * -1
+	}
+	return num
 }
