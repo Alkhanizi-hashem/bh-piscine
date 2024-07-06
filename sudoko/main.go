@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"os"
 	"strconv"
+
 	"github.com/01-edu/z01"
 )
 
@@ -23,6 +24,7 @@ func a() {
 		fmt.Println("Error")
 	}
 }
+
 func StrtoInt(StrArr []string) [N][N]int {
 	var sudoku [N][N]int
 	for i := 0; i < len(StrArr); i++ {
@@ -38,6 +40,7 @@ func StrtoInt(StrArr []string) [N][N]int {
 	}
 	return sudoku
 }
+
 func printGrid(sudoku [N][N]int) {
 	for i := 0; i < N; i++ {
 		for j := 0; j < N; j++ {
@@ -49,6 +52,7 @@ func printGrid(sudoku [N][N]int) {
 		}
 	}
 }
+
 func isSafetoPlace(sudoku [N][N]int, row int, col int, numberToPlace int) bool {
 	// Check if it is safe to place on the same row
 	for i := 0; i < N; i++ {
