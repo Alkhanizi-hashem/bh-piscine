@@ -23,7 +23,7 @@ func main() {
 		if error1 != nil {
 			fmt.Println("error")
 		} else {
-			fmt.Println(content)
+			fmt.Println(string(content))
 		}
 	}
 }
