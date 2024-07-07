@@ -8,8 +8,6 @@ func PrintWordsTables(a []string) {
 		for j := 0; j < len(a[i]); j++ {
 			z01.PrintRune(rune(x[j]))
 		}
-		if i < len(a)-1 {
-			z01.PrintRune('\n')
-		}
+		z01.PrintRune('\n')
 	}
 }
