@@ -8,20 +8,20 @@ import (
 func main() {
 	args := os.Args
 	if len(args)-1 <= 0 {
-		fmt.Println("File name missing")
+		fmt.Print("File name missing")
 		return
 	}
 	if len(args) > 2 {
-		fmt.Println("Too many arguments")
+		fmt.Print("Too many arguments")
 		return
 	}
 	filename, error := os.Open(args[1])
 	if error != nil {
-		fmt.Println("error")
+		fmt.Print("error")
 	} else {
 		content, error1 := os.ReadFile(filename.Name())
 		if error1 != nil {
-			fmt.Println("error")
+			fmt.Print("error")
 		} else {
 			fmt.Print(string(content))
 		}
