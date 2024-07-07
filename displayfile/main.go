@@ -7,12 +7,13 @@ import (
 
 func main() {
 	args := os.Args
-	if len(args)-1 < 0 {
+	if len(args)-1 <= 0 {
 		fmt.Println("File name missing")
 		return
 	}
 	if len(args) > 1 {
 		fmt.Println("Too many arguments")
+		return
 	}
 	filename, error := os.Open(args[1])
 	if error != nil {
