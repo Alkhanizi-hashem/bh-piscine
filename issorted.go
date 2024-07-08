@@ -1,7 +1,6 @@
 package piscine
 
 func IsSorted(f func(a, b int) int, a []int) bool {
-	flag := true
 	if len(a) <= 1 {
 		return true
 	}
@@ -11,7 +10,7 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 				continue
 			}
 			if f(a[i], a[i+1]) <= -1 {
-				flag = true
+				continue
 			} else {
 				return false
 			}
@@ -23,12 +22,20 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 				continue
 			}
 			if f(a[i], a[i+1]) >= 1 {
-				flag = true
+				continue
 			} else {
 				return false
 			}
-
 		}
 	}
-	return flag
+	if f(a[0], a[1]) == 0 {
+		for i := 0; i < len(a)-1; i++ {
+			if f(a[i], a[i+1]) == 0 {
+				continue
+			} else {
+				return false
+			}
+		}
+	}
+	return true
 }
