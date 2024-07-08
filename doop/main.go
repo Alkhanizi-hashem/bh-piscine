@@ -8,6 +8,9 @@ import (
 
 func main() {
 	args := os.Args
+	if len(args) != 4 {
+		return
+	}
 	a, error := strconv.Atoi(args[1])
 	b, error1 := strconv.Atoi(args[3])
 	if error != nil || error1 != nil {
