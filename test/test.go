@@ -1,8 +1,14 @@
 package main
 
-import "piscine"
+import (
+	"fmt"
+	"piscine"
+)
 
 func main() {
-	a := piscine.SplitWhiteSpaces("Hello how are you?")
-	piscine.PrintWordsTables(a)
+
+	result := []string{"a", "A", "1", "b", "B", "2", "c", "C", "3"}
+	piscine.AdvancedSortWordArr(result, piscine.Compare)
+
+	fmt.Println(result)
 }
