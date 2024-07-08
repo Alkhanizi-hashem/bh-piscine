@@ -1,7 +1,7 @@
 package piscine
 
 func IsSorted(f func(a, b int) int, a []int) bool {
-	flag := false
+	flag := true
 	if len(a) <= 1 {
 		return true
 	}
