@@ -6,7 +6,7 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 		if f(a[i], a[i+1]) == 0 {
 			continue
 		}
-		if f(a[i], a[i+1]) == 1 {
+		if f(a[i], a[i+1]) == -1 {
 			flag = true
 		} else {
 			flag = false
