@@ -4,13 +4,13 @@ func ShoppingSummaryCounter(str string) map[string]int {
 	s := SplitWhiteSpace(str)
 	m := make(map[string]int, len(s))
 	spcount := 0
-	for _, ch := range str {
-		if ch == ' ' && ch+1 == ' ' {
+	for i := 0; i < len(str); i++ {
+		if str[i] == ' ' && str[i+1] == ' ' {
 			spcount++
 		}
 	}
 	if spcount > 0 {
-		m[" "] = spcount
+		m[""] = spcount
 	}
 	for i := 0; i < len(s); i++ {
 		if m[s[i]] >= 1 {
