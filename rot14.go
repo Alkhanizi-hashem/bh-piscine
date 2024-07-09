@@ -11,7 +11,6 @@ func Rot14(s string) string {
 				a += string(x - 12)
 			}
 		}
-
 		if x >= 97 && x <= 122 {
 			if x < 'm' {
 				a += string(x + 14)
@@ -19,7 +18,7 @@ func Rot14(s string) string {
 				a += string(x - 12)
 			}
 		}
-		if (x < 97 || x > 122 )&& (x < 65 || x > 90) {
+		if (x < 97 || x > 122) && (x < 65 || x > 90) {
 			a += string(x)
 		}
 	}
