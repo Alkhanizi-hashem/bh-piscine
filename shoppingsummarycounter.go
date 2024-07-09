@@ -1,9 +1,21 @@
 package piscine
 
 func ShoppingSummaryCounter(str string) map[string]int {
+	
 	s := SplitWhiteSpace(str)
 	m := make(map[string]int, len(s))
+	spcount := 0
+	for _, ch := range str {
+		if ch == ' ' && ch+1 == ' ' {
+			spcount++
+		}
+	}
+	if spcount > 0 {
+		m[" "] = spcount
+	}
+
 	for i := 0; i < len(s); i++ {
+
 		if m[s[i]] >= 1 {
 			m[s[i]]++
 			continue
