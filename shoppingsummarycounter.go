@@ -1,0 +1,31 @@
+package piscine
+
+func ShoppingSummaryCounter(str string) map[string]int {
+	s := SplitWhiteSpace(str)
+	m := make(map[string]int, len(s))
+	for i := 0; i < len(s); i++ {
+		if m[s[i]] >= 1 {
+			m[s[i]]++
+			continue
+		}
+		m[s[i]] = 1
+	}
+	return m
+}
+
+func SplitWhiteSpace(s string) []string {
+	var arr []string
+	a := ""
+	for i := 0; i < len(s); i++ {
+		if s[i] == ' ' {
+			if a != "" {
+				arr = append(arr, a)
+			}
+			a = ""
+			continue
+		}
+		a += string(s[i])
+	}
+	arr = append(arr, a)
+	return arr
+}
