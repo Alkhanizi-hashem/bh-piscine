@@ -5,7 +5,10 @@ func ShoppingSummaryCounter(str string) map[string]int {
 	m := make(map[string]int, len(s))
 	spcount := 0
 	for i := 0; i < len(str); i++ {
-		if i+1 != len(str)-1 && str[i] == ' ' && str[i+1] == ' ' {
+		if i+1 == len(str)-1 {
+			return m
+		}
+		if str[i] == ' ' && str[i+1] == ' ' {
 			spcount++
 		}
 	}
