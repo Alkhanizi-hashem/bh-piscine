@@ -1,7 +1,6 @@
 package piscine
 
 func ShoppingSummaryCounter(str string) map[string]int {
-	
 	s := SplitWhiteSpace(str)
 	m := make(map[string]int, len(s))
 	spcount := 0
