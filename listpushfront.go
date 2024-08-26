@@ -6,7 +6,7 @@ func ListPushFront(l *List, data interface{}) {
 		l.Head = a
 		l.Tail = a
 	} else {
-		a.Next=l.Head
-		l.Head=a
+		a.Next = l.Head
+		l.Head = a
 	}
 }
